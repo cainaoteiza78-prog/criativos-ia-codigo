@@ -1,0 +1,13 @@
+# Private source candidate; no runtime inputs staged.
+node_modules/
+.next/
+out/
+.portfolio-fixture/
+.env*
+!.env.example
+*.log
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite*
